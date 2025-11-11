@@ -1,0 +1,22 @@
+::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+table, tr, th, td {
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: lightgray;
+}
+td {
+    background-color: white;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+h1 {
+    text-align: center;
+    color: darkblue;
+}
